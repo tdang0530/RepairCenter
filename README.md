@@ -2,7 +2,9 @@
 
 Ứng dụng Windows dành cho nhân viên trung tâm sửa chữa. Bản đầu dự kiến có 17 màn hình, từ tiếp nhận thiết bị đến thanh toán và bàn giao.
 
-Kho hiện có khung solution .NET 10 với bốn project. Khi chạy, ứng dụng mở cửa sổ mẫu `Form1`. Các màn hình nghiệp vụ và kết nối cơ sở dữ liệu sẽ được triển khai sau.
+Ứng dụng mở [FrmLogin](src/RepairCenter.WinForms/Forms/FrmLogin.cs) khi khởi động. Có thể thử nhập thông tin, ẩn hoặc hiện mật khẩu và nhấn Enter để kiểm tra các trường bắt buộc. Phần xác thực tài khoản và chuyển sang `FrmMain` sẽ được triển khai sau.
+
+Để chỉnh giao diện trong Visual Studio, chọn `RepairCenter.WinForms → Forms → FrmLogin.cs` rồi nhấn **Shift + F7**. Hình minh họa và biểu tượng được lưu trong `FrmLogin.resx`. Các góc bo tròn và màu viền khi chọn ô nhập hiển thị lúc chạy.
 
 ## Chạy trên Windows
 
