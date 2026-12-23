@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/RepairCenter.Application/RepairCenter.Application.csproj" />
+    <Project Path="src/RepairCenter.Domain/RepairCenter.Domain.csproj" />
+    <Project Path="src/RepairCenter.Infrastructure/RepairCenter.Infrastructure.csproj" />
+    <Project Path="src/RepairCenter.WinForms/RepairCenter.WinForms.csproj" />
+  </Folder>
+</Solution>

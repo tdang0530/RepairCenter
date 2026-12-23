@@ -1,0 +1,24 @@
+# Visual Studio and .NET
+.vs/
+**/bin/
+**/obj/
+*.user
+*.suo
+*.rsuser
+TestResults/
+*.log
+
+# Local configuration and credentials
+appsettings.json
+appsettings.*.json
+!appsettings.example.json
+.env
+.env.*
+!.env.example
+*.pfx
+
+# Local SQL Server data and backups
+*.mdf
+*.ndf
+*.ldf
+*.bak
