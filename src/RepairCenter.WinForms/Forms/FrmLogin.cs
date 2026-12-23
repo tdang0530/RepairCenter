@@ -26,7 +26,7 @@ namespace RepairCenter.WinForms.Forms
                 return;
             }
 
-            // Sẽ gọi dịch vụ xác thực khi có dữ liệu tài khoản.
+          
             lblLoi.Text = "Chưa kết nối dữ liệu tài khoản.";
         }
 
@@ -50,7 +50,7 @@ namespace RepairCenter.WinForms.Forms
 
             e.Graphics.SmoothingMode = SmoothingMode.AntiAlias;
             int le = LogicalToDeviceUnits(10);
-            using Pen but = new Pen(lblHuongDan.ForeColor, 1.6F * DeviceDpi / 96);
+            using Pen but = new Pen(Color.FromArgb(83, 102, 112), 1.6F * DeviceDpi / 96);
             e.Graphics.DrawLine(but, le, le, btnHienMatKhau.Width - le, btnHienMatKhau.Height - le);
         }
 
