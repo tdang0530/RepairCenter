@@ -1,0 +1,11 @@
+{
+  "profiles": {
+    "RepairCenter.WinForms": {
+      "commandName": "Project"
+    },
+    "FrmMain (xem thử)": {
+      "commandName": "Project",
+      "commandLineArgs": "--frm-main"
+    }
+  }
+}
