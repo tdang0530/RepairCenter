@@ -1,4 +1,4 @@
-﻿<Project Sdk="Microsoft.NET.Sdk">
+<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
     <OutputType>WinExe</OutputType>
@@ -9,8 +9,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\RepairCenter.Application\RepairCenter.Application.csproj" />
-    <ProjectReference Include="..\RepairCenter.Infrastructure\RepairCenter.Infrastructure.csproj" />
+    <ProjectReference Include="..\RepairCenter.BUS\RepairCenter.BUS.csproj" />
   </ItemGroup>
 
 </Project>

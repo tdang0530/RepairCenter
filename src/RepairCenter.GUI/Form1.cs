@@ -1,4 +1,4 @@
-namespace RepairCenter.WinForms;
+namespace RepairCenter.GUI;
 
 public partial class Form1 : Form
 {

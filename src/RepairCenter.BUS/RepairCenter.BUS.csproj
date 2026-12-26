@@ -6,7 +6,6 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\RepairCenter.Application\RepairCenter.Application.csproj" />
-    <ProjectReference Include="..\RepairCenter.Domain\RepairCenter.Domain.csproj" />
+    <ProjectReference Include="..\RepairCenter.DAL\RepairCenter.DAL.csproj" />
   </ItemGroup>
 </Project>

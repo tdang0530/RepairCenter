@@ -1,4 +1,4 @@
-namespace RepairCenter.WinForms;
+namespace RepairCenter.GUI;
 
 static class Program
 {
